@@ -1,6 +1,5 @@
 # adf-markdown
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/Trysac/u063-adf-markdown.svg)](https://pkg.go.dev/github.com/Trysac/u063-adf-markdown)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u063-adf-markdown/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u063-adf-markdown/actions/workflows/ci.yml)
 
