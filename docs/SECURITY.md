@@ -19,7 +19,7 @@ Not defended:
 - Unsupported node types are not converted. They become a placeholder, are skipped, or return an error, depending on `Unknown`.
 - No authentication, authorization or rate limiting exists; the library has no network surface.
 
-Supply chain: standard library only, `go.sum` verification, `govulncheck` in the local gates, Dependabot weekly updates, actions pinned by commit SHA, and minimal workflow permissions. Secrets: `gitleaks` runs locally and in CI, and `.env` files are git-ignored. The library never uses `unsafe` or `os/exec`.
+Supply chain: standard library only, `go.sum` verification, `govulncheck` in the local gates, actions pinned by commit SHA, and minimal workflow permissions. Secrets: `gitleaks` runs locally and in CI, and `.env` files are git-ignored. The library never uses `unsafe` or `os/exec`.
 
 ## Publishing
 
